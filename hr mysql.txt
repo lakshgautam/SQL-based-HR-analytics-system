@@ -1,0 +1,3 @@
+table names:- department,emp;oyees,performance_reviews
+
+database:- hr_analytics_db
